@@ -1,0 +1,205 @@
+/* ligth grey #F7F7F7 Sky Blue – #00AEEF Navy Blue – #0057B8 White – #FFFFFF */
+.signUp {
+    background: linear-gradient(260deg, #0057B8, #00AEEF);
+    width: 100%;
+    height: 40rem;
+    display: flex;
+    flex-direction: column;   /* 🔥 IMPORTANT */
+}
+
+.display{
+  display: flex;
+  margin-top: 10rem;
+}
+.signUp h2 {
+    font-size: 2.3rem;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    font-weight: 600;
+    color: #FFFFFF; /* White color for the heading */
+    margin: 1.5rem;
+}
+.signUp h2 span{
+  font-size: 2.5rem;
+  color: #0057B8;
+  text-decoration: underline;
+}
+.h2{  
+    font-size: 2.3rem;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    font-weight: 600;
+    color: #FFFFFF; /* White color for the heading */
+    margin: 1.5rem;
+    display: flex;
+}
+aside {
+  background: linear-gradient(160deg,#00AEEF,  #00AEEF,#0057B8);
+  position: fixed;       /* Sidebar fixed on screen */
+  top: 0;                /* top se start */
+  left: 0;               /* left edge se chipka hua */
+  height: 100vh;         /* Full viewport height */
+  width: 320px;          /* Sidebar width */
+  
+  color: #fff;           /* text color */
+  padding: 2rem 1rem;    /* inner spacing */
+  box-shadow: 2px 0 5px rgba(0,0,0,0.1); /* subtle shadow */
+  z-index: 1000;         /* always on top */
+}
+aside ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+aside li {
+  padding: 0.8rem 1.5rem;
+  cursor: pointer;
+  border-radius: 8px;
+  transition: all 0.3s;
+  font-size: 20px;
+  font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+  font-weight: 600;
+}
+
+aside li:hover,
+aside li.active {
+  background-color: #00AEEF; /* highlight on hover/active */
+}
+.h2  span{
+   font-size: 2.5rem;
+  color: #0057B8;
+  text-decoration: underline;
+}
+.left{
+  margin-top: -8rem;
+  margin-left: 4rem;
+  width: 45rem;
+  height: 25rem;
+  display: flex;
+  background-color: #FFFFFF;
+  border-radius:20px ;
+}
+.left h2{
+  font-size: 3rem;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    font-weight: 600; 
+    color: #0057B8;
+}
+.left p {
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    font-weight: 600; 
+    color: #F7F7F7;
+    background-color: #0057B8;
+    border-radius: 20px;
+    padding: 1rem;
+}
+
+.left .text{
+  margin: 2rem;
+}
+.left img {
+  overflow: hidden;
+  background:radial-gradient(#00AEEF,#0057B8) ;
+  border-radius: 20px 0px 0px 20px;
+}
+.right {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-top:-9rem ;
+  margin-left: 2rem;
+  border-radius: 20px;
+}
+.left .text{
+  background: radial-gradient(#00AEEF,#FFFFFF,#FFFFFF);
+}
+form button {
+  padding: 10px;
+  font-size: 1.5rem;
+  border: 1px solid transparent;
+  border-radius: 20px;
+  background-color: #00AEEF;
+  color: #FFFFFF;
+}
+.right form {
+  display: flex;
+  flex-direction: column;  /* vertical stack */
+  gap: 1rem;               /* space between elements */
+  width: 25rem;
+  max-width: 28rem;
+  padding: 2rem;
+  background-color: #FFFFFF; /* white background */
+  border-radius: 20px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+}
+
+.right form h2 {
+  color: #0057B8;         /* navy blue heading */
+  text-align: center;
+  margin-bottom: 1rem;
+  font-size: 2.5rem;
+}
+
+.right form input,
+.right form select {
+  padding: 0.8rem 1rem;
+  border-radius: 8px;
+  border: none;
+  font-size: 1rem;
+  outline: none;
+  background-color: #0057B8; /* input background */
+  color: #FFFFFF;            /* input text */
+  transition: all 0.3s ease;
+}
+
+.right form input::placeholder {
+  color: rgba(255,255,255,0.7); /* slightly lighter placeholder */
+}
+
+.right form select {
+  cursor: pointer;
+}
+
+.right form input:focus,
+.right form select:focus {
+  box-shadow: 0 0 0 3px rgba(0, 174, 239, 0.3); /* subtle focus glow */
+}
+.dashboard{
+  margin-left: 23rem;
+}
+.dashboard h2{
+  margin: 1rem;
+  font-size: 2.5rem;
+  font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+  font-weight: 600;
+  color: #0057B8;
+}
+.dashboard .p{
+  margin-top: -1rem;
+  margin-left: 1rem;
+  font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+  font-weight: 600;
+  color: #00AEEF;
+}
+.dashboard {
+  font-family: Arial, sans-serif;
+  padding: 20px;
+}
+
+.cards {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+  margin-bottom: 20px;
+}
+.card {
+  flex: 1 1 200px;
+  background: #f4f4f8;
+  padding: 20px;
+  border-radius: 12px;
+  text-align: center;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+  font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+  font-weight: 600;
+}
+
+
